@@ -11,3 +11,9 @@ tämän jälkeen suoritin komennon: sudo lshw -short -sanitize
 
 
 Tietokoneen perustietoina näkyi määritetyt asetukset, jotka sitä asentaessa oli annettu. Näytönohjain on tosin pelkistetty svga II adapteri.
+
+c)
+Suoritin komennon sudo apt-get install htop tmux lynx.
+
+Htop komento avaa näkymän:
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/8bb568a8-c66e-4342-9d66-31091104118c)
