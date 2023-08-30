@@ -17,3 +17,7 @@ Suoritin komennon sudo apt-get install htop tmux lynx.
 
 Htop komento avaa näkymän:
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/8bb568a8-c66e-4342-9d66-31091104118c)
+
+lynx komento avaa näkymän:
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/de9fdc7e-196d-4bff-b7c3-f912b9b5520c)
+
