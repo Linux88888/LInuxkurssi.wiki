@@ -1,6 +1,13 @@
 a) avasin terminaalin ja suoritin komennon sudo apt-get -y install micro
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/f9db9388-ba6a-41e9-beef-7b903cf3f340)
+
+
 b) listaus toiminto ei suoraan toiminut joteh asensin lshw paketin. sudo apt-get install lshw
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d22743c6-2a68-445c-a341-71dc3f180e34)
+
+
 tämän jälkeen suoritin komennon: sudo lshw -short -sanitize
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/88811444-a8a9-4002-bf1c-ca59e55396e0)
+
+
+Tietokoneen perustietoina näkyi määritetyt asetukset, jotka sitä asentaessa oli annettu. Näytönohjain on tosin pelkistetty svga II adapteri.
