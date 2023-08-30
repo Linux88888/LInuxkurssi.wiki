@@ -57,3 +57,11 @@ Syötin seuraavat komennot:
 Syötin seuraavat komennot:
 /var/log/syslog
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fde60b05-2132-44a3-a358-c765baae26d1)
+
+e)
+
+Syötin seuraavat komennot:
+
+/etc/passwd
+ls /etc/ | grep passwd
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/ba4989f7-6f1e-4131-ae6e-4462c6c987bc)
