@@ -69,3 +69,10 @@ ls /etc/ | grep passwd
 Syötin seuraavat komennot:
 grep -rl "valtteri"
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/2c4ef521-1c0b-47fa-a6b7-086bff1a99f0)
+
+f) 
+Aiemmin oli jo putki esimerkki: 
+Syötin seuraavat komennot:
+/etc/passwd
+ls /etc/ | grep passwd
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/ba4989f7-6f1e-4131-ae6e-4462c6c987bc)
