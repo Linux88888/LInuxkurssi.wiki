@@ -1,3 +1,10 @@
+x)
+Järjestelmänhallinta: Käytetään 'sudo' komentoa suorittamaan tehtäviä korkeammilla oikeuksilla.
+SSH-etäohjaus: ssh ja scp komentoja käytetään turvalliseen etäyhteyden muodostamiseen ja tiedostojen siirtoon.
+Perusnavigointi: Käytetään komentoja kuten pwd, ls, cd, ja less liikkumiseen ja tiedostojen tarkasteluun.
+Tiedostonhallinta: Komentoja kuten mkdir, mv, cp, ja rm käytetään tiedostojen ja hakemistojen luomiseen, siirtämiseen ja poistamiseen.
+Paketinhallinta: apt-get ja dpkg komentoja käytetään ohjelmistopakettien hallintaan: asennukseen, päivittämiseen ja poistamiseen.
+
 a) avasin terminaalin ja suoritin komennon sudo apt-get -y install micro
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/f9db9388-ba6a-41e9-beef-7b903cf3f340)
 
