@@ -54,3 +54,6 @@ Syötin seuraavat komennot:
 /media/usbdisk
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/6aebbbbf-e13c-4997-b328-c51ca38c2312)
 
+Syötin seuraavat komennot:
+/var/log/syslog
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fde60b05-2132-44a3-a358-c765baae26d1)
