@@ -21,3 +21,8 @@ Htop komento avaa näkymän:
 lynx komento avaa näkymän:
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/de9fdc7e-196d-4bff-b7c3-f912b9b5520c)
 
+tmux komento avaa näkymän:
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/4a6487cc-e2e3-4781-a35f-bc9c216ad6e2)
+
+
+d)
