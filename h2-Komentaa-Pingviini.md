@@ -33,3 +33,24 @@ tmux komento avaa näkymän:
 
 
 d)
+
+Syötin seuraavat komennot:
+/ (Root Directory)
+/bin/bash
+ls / | head -1
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c446a263-8910-4024-861c-ac346ebc58d8)
+
+Syötin seuraavat komennot:
+/home/valtteri/Desktop
+ls /home/ | head -1
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d9ad43b1-0852-4163-8660-24ee668ad13c)
+
+Syötin seuraavat komennot:
+/etc/passwd
+ls /etc/ | grep passwd
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/ba4989f7-6f1e-4131-ae6e-4462c6c987bc)
+
+Syötin seuraavat komennot:
+/media/usbdisk
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/6aebbbbf-e13c-4997-b328-c51ca38c2312)
+
