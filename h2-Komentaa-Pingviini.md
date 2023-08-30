@@ -76,3 +76,6 @@ Syötin seuraavat komennot:
 /etc/passwd
 ls /etc/ | grep passwd
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/ba4989f7-6f1e-4131-ae6e-4462c6c987bc)
+
+g) Auth.log tiedostoa ei löytynyt
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/252e62cd-40a8-418c-b710-adf69c2a08fe)
