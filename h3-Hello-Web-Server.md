@@ -84,7 +84,6 @@ Testataan sivua ja avataan selain. Avataan sivu localhost/~valtteri/ ja sivu nä
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/89f8b0dc-1329-4666-8bf8-de691cce6d9c)
 
-d)
 
 e)
 
@@ -120,3 +119,15 @@ Curl teron sivut taas palauttaa:
 
 
 Get pyyntö on lähetetty ja vastauksena saadaan html koodin teron sivuilta. Tämä on Teron verkkosivun näkymä, tosin verkkosivula se näkyy vain tekstitiedostona, jollei käytä näytä sivunlähdekoodi ominaisuutta.
+
+
+
+Lähteet: 
+
+https://validator.w3.org/nu/#textarea
+https://terokarvinen.com/2012/short-html5-page/
+https://terokarvinen.com/2008/05/02/install-apache-web-server-on-ubuntu-4/
+http://example.com/~tero
+https://terokarvinen.com/2023/linux-palvelimet-2023-alkusyksy/#h3-hello-web-server
+Tunti materiaali, eli omat muistiinpanot.
+
