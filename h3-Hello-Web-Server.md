@@ -68,6 +68,13 @@ Uuden public html sivun luonti ei aluksi onnistunut, koska käyttäjillä ei oll
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d288bab1-7a5b-4946-b918-db98c9aecb49)
 
+On erittäin tärkeä avata oikea kansio cd public_html komennolla, jotta nano osaa tallentaa tiedoston oikeaan paikkaan.
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/4f9aaf17-4db1-4e7b-96ec-4d7d4e61c0f8)
+
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/1d4fe71a-e25b-4c2f-995d-41e9232f28a1)
+
 Avataan nano index.html ja kirjoitetaan yksinkertainen html koodi, jolla testataan sivuston toimintaa. Nano tiedosto tallennetaan ctrl + 0 ja ohjelmasta poistutaan komennolla ctrl + X.
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c0be6fca-5025-4033-9ab8-403b50c17ba4)
