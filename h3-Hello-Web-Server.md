@@ -80,6 +80,6 @@ Avataan nano index.html ja kirjoitetaan yksinkertainen html koodi, jolla testata
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c0be6fca-5025-4033-9ab8-403b50c17ba4)
 
 
-Sivu näkyy localhost/~valtterti/
+Testataan sivua ja avataan selain. Avataan sivu localhost/~valtteri/ ja sivu näkyy osoitteessa localhost/~valtterti/
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/89f8b0dc-1329-4666-8bf8-de691cce6d9c)
