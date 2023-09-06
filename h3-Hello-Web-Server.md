@@ -44,3 +44,20 @@ Testaa Apache-palvelimen toiminta kirjoittamalla verkkoselaimeen virtuaalikonees
 
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/25d626b6-0c48-4d6b-b577-e56a35483192)
+
+
+b)
+
+Avataan Apache access.log:
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c5f69b08-c968-4087-92b0-f090c24d292d)
+
+127.0.0.1 on IP-osoite, josta pyyntö on tehty ja se on local hostin osoite, koska komento suoritetaan omalta virtuaali koneelta.
+
+Get on tyyppi ja tässä tapauksessa HTTP.
+
+200 tarkoittaa että pyyntö onnistui
+
+3380 on vastauksen koko tavuina
+
+User-agent kertoo selaimen ja käyttöjärjestelmän tiedot
