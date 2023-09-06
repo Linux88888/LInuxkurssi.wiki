@@ -125,9 +125,14 @@ Get pyyntö on lähetetty ja vastauksena saadaan html koodin teron sivuilta. Tä
 Lähteet: 
 
 https://validator.w3.org/nu/#textarea
+
 https://terokarvinen.com/2012/short-html5-page/
+
 https://terokarvinen.com/2008/05/02/install-apache-web-server-on-ubuntu-4/
+
 http://example.com/~tero
+
 https://terokarvinen.com/2023/linux-palvelimet-2023-alkusyksy/#h3-hello-web-server
+
 Tunti materiaali, eli omat muistiinpanot.
 
