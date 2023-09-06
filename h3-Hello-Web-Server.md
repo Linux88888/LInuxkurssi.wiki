@@ -88,7 +88,7 @@ d)
 
 e)
 
-Avataan jälleen nano index.html public_html kansiossa ja muokataan koodi seuraavan laiseksi:
+Avataan jälleen nano index.html public_html kansiossa ja muokataan koodi seuraavanlaiseksi:
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d63343f6-30e1-4ede-aea8-fd525fcf0df5)
 
