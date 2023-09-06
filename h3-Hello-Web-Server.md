@@ -83,3 +83,19 @@ Avataan nano index.html ja kirjoitetaan yksinkertainen html koodi, jolla testata
 Testataan sivua ja avataan selain. Avataan sivu localhost/~valtteri/ ja sivu näkyy osoitteessa localhost/~valtterti/
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/89f8b0dc-1329-4666-8bf8-de691cce6d9c)
+
+d)
+
+e)
+
+Avataan jälleen nano index.html public_html kansiossa ja muokataan koodi seuraavan laiseksi:
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d63343f6-30e1-4ede-aea8-fd525fcf0df5)
+
+Testataan koodi osoitteessa: https://validator.w3.org/nu/#textarea
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fcf308ee-6ac2-4a9c-ae75-f76a4c0b5d86)
+
+Koodi on validi html5.
+f)
+
