@@ -104,3 +104,11 @@ Otetaan komento curl -I teron sivulle.
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/362058d7-44cf-4f8e-888e-cebdddb8cd52)
 
+ - 404 virhe on tyypillinen sivua ei löydy
+ - cache-control kertoo välimuistin  keston sekuntteina
+ - content type on html ja merkistö UTF-8
+ - date kertoo koska vastaus lähetettiin palvelimelta
+ - expires kertoo milloin välimuistin vastaus vanhenee
+ - server palvelinohjelmiston nimen
+ - vary tarkoittaa että pyynnöstä riippuen voi tulla erilainen vastaus
+ - content length kertoo sisällön pituuden tavuina
