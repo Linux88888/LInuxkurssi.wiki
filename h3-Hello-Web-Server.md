@@ -112,3 +112,11 @@ Otetaan komento curl -I teron sivulle.
  - server palvelinohjelmiston nimen
  - vary tarkoittaa että pyynnöstä riippuen voi tulla erilainen vastaus
  - content length kertoo sisällön pituuden tavuina
+
+
+Curl teron sivut taas palauttaa:
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d055715d-132f-4fc9-8b8b-4f4cba2ce7d3)
+
+
+Get pyyntö on lähetetty ja vastauksena saadaan html koodin teron sivuilta. Tämä on Teron verkkosivun näkymä, tosin verkkosivula se näkyy vain tekstitiedostona, jollei käytä näytä sivunlähdekoodi ominaisuutta.
