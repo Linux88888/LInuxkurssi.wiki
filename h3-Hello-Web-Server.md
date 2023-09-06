@@ -64,6 +64,15 @@ User-agent kertoo selaimen ja käyttöjärjestelmän tiedot
 
 c)
 
-Uuden public html sivun luonti ei aluksi onnistunut, koska käyttäjillä ei ollut oikeuksia luoda public_html tiedostoa, koska kaikki kansiossa sisällä oleva on julkaistavissa internettiin.
+Uuden public html sivun luonti ei aluksi onnistunut, koska käyttäjillä ei ollut oikeuksia luoda public_html tiedostoa, koska kaikki kansiossa sisällä oleva on julkaistavissa internettiin. Alla olevassa kuvakaappauksessa mkdir tiedosto public_html on jo luotu ja sen takia sitä ei voi luoda uudelleen.
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d288bab1-7a5b-4946-b918-db98c9aecb49)
+
+Avataan nano index.html ja kirjoitetaan yksinkertainen html koodi, jolla testataan sivuston toimintaa. Nano tiedosto tallennetaan ctrl + 0 ja ohjelmasta poistutaan komennolla ctrl + X.
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c0be6fca-5025-4033-9ab8-403b50c17ba4)
+
+
+Sivu näkyy localhost/~valtterti/
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/89f8b0dc-1329-4666-8bf8-de691cce6d9c)
