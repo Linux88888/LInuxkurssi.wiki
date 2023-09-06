@@ -97,5 +97,10 @@ Testataan koodi osoitteessa: https://validator.w3.org/nu/#textarea
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fcf308ee-6ac2-4a9c-ae75-f76a4c0b5d86)
 
 Koodi on validi html5.
+
 f)
+
+Otetaan komento curl -I teron sivulle.
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/362058d7-44cf-4f8e-888e-cebdddb8cd52)
 
