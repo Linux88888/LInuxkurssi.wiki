@@ -61,3 +61,9 @@ Get on tyyppi ja tässä tapauksessa HTTP.
 3380 on vastauksen koko tavuina
 
 User-agent kertoo selaimen ja käyttöjärjestelmän tiedot
+
+c)
+
+Uuden public html sivun luonti ei aluksi onnistunut, koska käyttäjillä ei ollut oikeuksia luoda public_html tiedostoa, koska kaikki kansiossa sisällä oleva on julkaistavissa internettiin.
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d288bab1-7a5b-4946-b918-db98c9aecb49)
