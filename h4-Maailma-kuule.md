@@ -131,6 +131,9 @@ Tarkastetaan lokit vielä tältä päivältä:
 
 journalctl --since today
 
+Journalissa pääsee isolla G kirjaimella pohjalle, jolloin on helpompi nähdä lokin viimeisimmät vaiheet.
+
+
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fb088220-516a-4c41-9f33-6fd60cb350bb)
 
 Samoista osoitteista näyttäisi tulevan yhteyksiä eli joku saattaa yrittää murtautua tai kyseessä voi olla myös bottiverkkoja, jotka skannaavat internettiä. Tämä voi olla myös vain normaalia verkkoliikennettä, josta ei tarvitse huolehtia.
