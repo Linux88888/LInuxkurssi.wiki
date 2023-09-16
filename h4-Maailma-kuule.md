@@ -1,51 +1,101 @@
 x) 
 Karvinen kertoo, miten pääset alkuun uuden virtuaalipalvelimen kanssa DigitalOceanissa ja miten saat DNS-nimen pystyyn NameCheapissa.
+
 Muista käyttää kunnon salasanoja - aina!
+
 Jutussa mainitaan myös muita samantyyppisiä palveluita ja vinkataan GitHub Education student packista.
+
 Saat vinkit, miten luot uuden palvelimen DigitalOceanissa.
+
 Lisäksi ohjeita palomuurin pystyttämiseen, miten tehdä itsellesi sudo-oikeudet ja miten pitää palvelin ajan tasalla.
+
 Lopuksi vinkit, miten saat hienon domain-nimen NameCheapissa.
 
 a)
 Vuokrataan cloud.linode.com osoitteesta virtuaalikone:
+
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/a39b5294-d5fa-42cc-9762-f3fd4b28816f)
+
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/2e1cdce5-8f96-43b6-8192-4de072f44237)
+
 Kone on jaettu prossesorin osalta, sillä meillä ole tällä hetkellä suuremmalle kapasiteetille käyttöä.
+
 Root salasana pitää muistaa, sillä ilman sitä ei serverin pystyttämisessä pääse eteenpäin.
+
 Tämän salasanan pitää myös olla vahva, sillä ilman vahvaa salasanaa, joku murtautuu tälle koneelle.
 
 
 b)
 Otetaan ssh yhteys koneeseen ssh root@ip osoite linodesta.
+
 syötetään salasana, joka annettiin virtuaalikonetta asentaessa.
+
 ajetaan komennot:
+
  sudo apt-get update
+
  sudo apt-get installl ufw
+
  sudo ufw allow 22/tcp ja sudo efw enable ja sudo ufw allow 80/tcp
+
  sudo apt-get upgrade
 
 Tehdään uusi sudo käyttäjä ja poistetaan root tunnus käytöstä.
+
 ajetaan komennot:
+
 sudo adduser valtteri
+
 sudo adduser valtteri sudo
+
 sudo adduser valtteri adm
+
 sudo adduser valtteri admin
 
 Avataan uusi terminaali ja yhdistetään ssh valtteri@ip osoite
+
 Kirjaudutaan sisään ja ajetaan komennot:
+
 sudo apt-get update
+
 sudo apt-get upgrade
+
 sudo käyttäjä toimii, joten voidaan sulkea root tili.
 
 suoritetaan komennot:
+
 sudo usermod --lock root
+
 sudoedit /etc/ssh/sshd_config
+
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/0b0b285c-91b3-4c10-a77d-af005d898902)
+
 permitrootlogin kohtaan yes tilalle kirjoitetaan no.
+
 ctrl + o ja talletaan tiedosto
+
 sudo service ssh restart.
 
 Nyt root on lukittu ja ssh on käynnistetty uudelleen.
 
 c)
+Otetaan ssh valtteri@ip osoite.
 
+Kirjoitetaan komennot:
+
+sudo apt update
+
+sudo apt install apache2
+
+sudo systemctl start apache2
+
+sudo systemctl enable apache2
+
+echo "Tervetuloa" | sudo tee /var/www/html/index.html
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/513d09e6-3b26-4011-aa2c-665942b66ac3)
+
+Ladattiin päivitykset ja asennettiin apache2. Käynnistettiin ja laitettiin apache2 toimivaksi.
+Luotiin Apachen oletus sivun tilalle "Tervetuloa" sivu. 
+Testattiin verkkoselaimella pääsyä tälle sivulle.
+Sivu toimii.
