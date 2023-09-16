@@ -127,5 +127,19 @@ Komennolla (Pluggable Authentication Modules) ei löytynyt vielä mitään.
 
 Authentikointi näyttää vielä toistaiseksi normaalilta.
 
+Tarkastetaan lokit vielä tältä päivältä:
 
+journalctl --since today
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/fb088220-516a-4c41-9f33-6fd60cb350bb)
+
+Samoista osoitteista näyttäisi tulevan yhteyksiä eli joku saattaa yrittää murtautua tai kyseessä voi olla myös bottiverkkoja, jotka skannaavat internettiä. Tämä voi olla myös vain normaalia verkkoliikennettä, josta ei tarvitse huolehtia.
+
+
+
+Lähteet:
+
+https://www.zdnet.com/article/botnets-have-been-silently-mass-scanning-the-internet-for-unsecured-env-files/
+https://www.malwarebytes.com/blog/business/2023/04/port-scan-attacks-protecting-your-business-from-rdp-attacks-and-mirai-botnets
+https://terokarvinen.com/2017/first-steps-on-a-new-virtual-private-server-an-example-on-digitalocean/
  
