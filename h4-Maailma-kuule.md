@@ -101,6 +101,7 @@ Testattiin verkkoselaimella pääsyä tälle sivulle.
 Sivu toimii.
 
 d)
+
 Ajetaan komennot:
 
 Sudo apt-get update
@@ -111,6 +112,10 @@ Tällä päivitettiin pakettiluettelo ja poistettiin mahdolliset vanhat paketit.
 
 
 Tarkistetaan logia:
+
+Komennolla tarkastetaan verkkosivun tilastoa (tuloste on ip osoite ja selaimen malli sekä kellonaika: 
+
+cat /var/log/apache2/access.log
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/6aadefb7-27e7-4f03-9626-158bfa8629c0)
 
