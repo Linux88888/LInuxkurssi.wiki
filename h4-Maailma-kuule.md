@@ -13,3 +13,39 @@ Vuokrataan cloud.linode.com osoitteesta virtuaalikone:
 Kone on jaettu prossesorin osalta, sillä meillä ole tällä hetkellä suuremmalle kapasiteetille käyttöä.
 Root salasana pitää muistaa, sillä ilman sitä ei serverin pystyttämisessä pääse eteenpäin.
 Tämän salasanan pitää myös olla vahva, sillä ilman vahvaa salasanaa, joku murtautuu tälle koneelle.
+
+
+b)
+Otetaan ssh yhteys koneeseen ssh root@ip osoite linodesta.
+syötetään salasana, joka annettiin virtuaalikonetta asentaessa.
+ajetaan komennot:
+ sudo apt-get update
+ sudo apt-get installl ufw
+ sudo ufw allow 22/tcp ja sudo efw enable ja sudo ufw allow 80/tcp
+ sudo apt-get upgrade
+
+Tehdään uusi sudo käyttäjä ja poistetaan root tunnus käytöstä.
+ajetaan komennot:
+sudo adduser valtteri
+sudo adduser valtteri sudo
+sudo adduser valtteri adm
+sudo adduser valtteri admin
+
+Avataan uusi terminaali ja yhdistetään ssh valtteri@ip osoite
+Kirjaudutaan sisään ja ajetaan komennot:
+sudo apt-get update
+sudo apt-get upgrade
+sudo käyttäjä toimii, joten voidaan sulkea root tili.
+
+suoritetaan komennot:
+sudo usermod --lock root
+sudoedit /etc/ssh/sshd_config
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/0b0b285c-91b3-4c10-a77d-af005d898902)
+permitrootlogin kohtaan yes tilalle kirjoitetaan no.
+ctrl + o ja talletaan tiedosto
+sudo service ssh restart.
+
+Nyt root on lukittu ja ssh on käynnistetty uudelleen.
+
+c)
+
