@@ -99,3 +99,21 @@ Ladattiin päivitykset ja asennettiin apache2. Käynnistettiin ja laitettiin apa
 Luotiin Apachen oletus sivun tilalle "Tervetuloa" sivu. 
 Testattiin verkkoselaimella pääsyä tälle sivulle.
 Sivu toimii.
+
+d)
+Ajetaan komennot:
+
+Sudo apt-get update
+
+Sudo apt-get dist-upgrade
+
+Tällä päivitettiin pakettiluettelo ja poistettiin mahdolliset vanhat paketit.
+
+
+Tarkistetaan logia:
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/6aadefb7-27e7-4f03-9626-158bfa8629c0)
+
+journalctl --grep pam_ --priority err
+
+Komennolla (Pluggable Authentication Modules) ei löytynyt vielä mitään. 
