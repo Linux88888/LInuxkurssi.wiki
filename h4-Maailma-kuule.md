@@ -124,4 +124,8 @@ journalctl --grep pam_ --priority err
 Komennolla (Pluggable Authentication Modules) ei löytynyt vielä mitään.
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/547799ce-152e-428e-96c2-99e17b52c643)
+
+Authentikointi näyttää vielä toistaiseksi normaalilta.
+
+
  
