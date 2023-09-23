@@ -1,0 +1,25 @@
+x)
+
+https://terokarvinen.com/2016/02/16/new-default-website-with-apache2-show-your-homepage-at-top-of-example-com-no-tilde/
+
+- Artikkeli kertoo, kuinka määrittää Apache2-palvelin näyttämään kotisivu ilman tilde-merkkiä.
+
+- Ohjeet sisältävät komentoja Apache2-palvelimen asentamiseksi ja määrittämiseksi.
+
+- Artikkelissa korostetaan, että oletussivusto voidaan korvata omalla sivustolla.
+
+https://terokarvinen.com/2018/04/10/name-based-virtual-hosts-on-apache-multiple-websites-to-single-ip-address/
+
+- Artikkeli kertoo, kuinka isännöidä useita verkkosivustoja yhdellä IP-osoitteella Apache-palvelimella.
+
+- Ohjeet sisältävät komentoja virtuaalisten isäntien lisäämiseksi ja määrittämiseksi.
+
+- Artikkelissa mainitaan, että nimipohjainen virtuaalinen isännöinti on yksinkertaisempaa ja vähentää IP-osoitteiden tarvetta.
+
+https://httpd.apache.org/docs/2.4/vhosts/name-based.html
+
+- Dokumentti kuvaa, milloin ja miten käyttää nimipohjaisia virtuaalisia isäntiä.
+
+- Nimipohjaiset virtuaaliset isännät mahdollistavat useiden verkkosivustojen isännöinnin yhdellä IP-osoitteella.
+
+- Dokumentissa annetaan ohjeita virtuaalisten isäntien määrittämiseen ja selitetään, kuinka palvelin valitsee oikean virtuaalisen isännän.
