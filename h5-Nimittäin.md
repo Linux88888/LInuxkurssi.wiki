@@ -42,4 +42,4 @@ b)
 
 Host finnair.lat palauttaa ip osoitteen sivulle finnair.lat
 
-Dig palauttaa dns tiedot sivustosta.
+Dig palauttaa dns tiedot sivustosta. Latenssi ja dns palvelimien osoitteet näkyvät ylhäällä. Noerror eli sivustolla ei ole virhettä.
