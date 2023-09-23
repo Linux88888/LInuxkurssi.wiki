@@ -35,3 +35,7 @@ Syötetään tiedot ja sivu on ostettu vuodeksi.
 Domain listasta pitää siirtyä advanced dns välilehdelle ja ohjata liikenne oman virtuaalipalvelun kautta.
 
 Lisäsin uuden A rekordin sinne host @ ja value oma ip osoite ja TTL Automatic
+
+b)
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/01fbf7df-560f-4354-884b-b739bbc4df80)
