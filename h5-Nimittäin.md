@@ -23,3 +23,15 @@ https://httpd.apache.org/docs/2.4/vhosts/name-based.html
 - Nimipohjaiset virtuaaliset isännät mahdollistavat useiden verkkosivustojen isännöinnin yhdellä IP-osoitteella.
 
 - Dokumentissa annetaan ohjeita virtuaalisten isäntien määrittämiseen ja selitetään, kuinka palvelin valitsee oikean virtuaalisen isännän.
+
+a)
+
+Vuokrataan nimi osoitteesta https:namecheap.com
+
+Finnair.lat oli vapaana 2e vuosi. 
+
+Syötetään tiedot ja sivu on ostettu vuodeksi.
+
+Domain listasta pitää siirtyä advanced dns välilehdelle ja ohjata liikenne oman virtuaalipalvelun kautta.
+
+Lisäsin uuden A rekordin sinne host @ ja value oma ip osoite ja TTL Automatic
