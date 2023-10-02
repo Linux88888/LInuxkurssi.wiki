@@ -46,7 +46,7 @@ source djangoenv/bin/activate
 
 Virtuaaliympäristö on aktivoituna
 
-**Asennetaan djano virtuaaliympäristöön**
+**Asennetaan django virtuaaliympäristöön**
 
 pip install django
 
