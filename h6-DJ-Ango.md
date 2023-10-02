@@ -139,3 +139,6 @@ Toimii siis loistavasti
 
 
 **c)**
+
+
+
