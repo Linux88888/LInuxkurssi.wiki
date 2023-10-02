@@ -92,3 +92,13 @@ Ctrl + o tallennetaan tiedosto
 y kyllä
 
 ctrl + x poistutaan nanosta
+
+**Lisätään crm asennettuihin applikaatioihin**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/47b06d2c-9fa5-4a38-92a6-3e37be6edf5b)
+
+Ctrl + o tallennetaan tiedosto 
+
+y kyllä
+
+ctrl + x poistutaan nanosta
