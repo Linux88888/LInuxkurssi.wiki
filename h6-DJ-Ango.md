@@ -33,20 +33,25 @@ sudo apt install python3 python3-pip python3-venv
 
 **Luodaan virtuaaliympäristö Pythonille**
 python3 -m venv djangoenv
+
 **Aktivoidaan viruaaliympäristö**
 source djangoenv/bin/activate
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/c80c209b-b8f3-45d3-bbc8-e9f666c62e57)
 Virtuaaliympäristö on aktivoituna
+
 **Asennetaan djano virtuaaliympäristöön**
 pip install django
+
 **Luodaan uusi djano projekti**
 django-admin startproject myproject
+
 **Siirrytään omaan projektiin**
 cd myproject
 ./manage.py runserver
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/018815bb-ef01-46fb-b151-a1586ab0ef1e)
 
-
+**http://127.0.0.1:8000/ kun avataan sivu nähdään, että django on asentenut oikein.**
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/bb9783db-bf4c-47c2-bb52-f4057b92d72a)
 
 
 
