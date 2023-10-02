@@ -83,3 +83,12 @@ y kyllä
 
 ctrl + x poistutaan nanosta
 
+Avataan nanossa crm/admin.py tiedosto
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/57d6d4bf-f837-4447-8b98-f344d3687ac6)
+
+Ctrl + o tallennetaan tiedosto 
+
+y kyllä
+
+ctrl + x poistutaan nanosta
