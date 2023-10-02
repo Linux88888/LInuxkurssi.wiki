@@ -1,3 +1,5 @@
+x)
+
 **Python Web/ Idea to Production / 2023 / Tero Karvinen**
 - Palvelee asiakkaita Linuxilla, Macilla, Windowsilla, iPhonella, Androidilla - millä vain selaimella.
 - Toimii käyttäjillä asentamatta mitään.
@@ -21,3 +23,18 @@
 - Poista DEBUG-tila käytöstä ja määritä sallitut isännät.
 - Palvele staattisia tiedostoja Apache-palvelimella.
 - Vianmääritys: Tarkista virhelokit ja varmista, että Django ja Apache on asennettu oikein.
+
+a)
+
+**Asennetaan paketit: **
+sudo apt update
+sudo apt upgrade
+sudo apt install python3 python3-pip python3-venv
+
+**Luodaan virtuaaliympäristö Pythonille**
+python3 -m venv djangoenv
+**Aktivoidaan viruaaliympäristö**
+source djangoenv/bin/activate
+
+
+
