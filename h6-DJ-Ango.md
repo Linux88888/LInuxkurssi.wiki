@@ -141,4 +141,21 @@ Toimii siis loistavasti
 **c)**
 
 
+**Asennetaan päivitykset:**
 
+ sudo apt-get update 
+ sudo apt-get -y install apache2
+
+**Luodaan uusi tiedosto**
+
+mkdir -p publicwsgi/valtteri/static/
+
+**Tehdään sivu**
+
+echo "Statically see you at TeroKarvinen.com."|tee publicwsgi/valtteri/static/index.html
+
+**Muokataan tiedostoa:**
+ 
+sudoedit /etc/apache2/sites-available/valtteri.conf
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/64de248e-74b4-40ea-bbaa-2a01a92daa07)
