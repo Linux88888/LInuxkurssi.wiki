@@ -120,3 +120,22 @@ ctrl + x poistutaan nanosta
 ./manage.py runserver
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/cb1e6fdf-d8d1-43ab-ba72-91ad759f5ae8)
+
+Tämän jälkeen 127.0.0.1 tarjosi erroria. Sivu ei voi yhdistää. 
+
+Terminaali auki ja ctrl + c (suljetaan palvelin)
+
+Käynnistetään uudelleen kehityspalvelin
+
+./manage.py runserver
+
+Avataan sivu 
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/7d8cef2e-aedc-42ab-ac42-6e1337fe10f8)
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/9ab522fb-2f6e-4aaf-89ef-73d55dc398be)
+
+Toimii siis loistavasti
+
+
+**c)**
