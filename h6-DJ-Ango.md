@@ -102,3 +102,12 @@ Ctrl + o tallennetaan tiedosto
 y kyllä
 
 ctrl + x poistutaan nanosta
+
+**Luodaan tietokannat**
+
+./manage.py makemigrations
+
+./manage.py migrate
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/333fe3d1-14a3-489a-a9ac-52d6be4d494f)
+
