@@ -111,3 +111,6 @@ ctrl + x poistutaan nanosta
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/333fe3d1-14a3-489a-a9ac-52d6be4d494f)
 
+**Luodaan admin käyttäjä**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/697b0373-b5c5-4a76-8c70-537aedc41c1d)
