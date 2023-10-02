@@ -114,3 +114,9 @@ ctrl + x poistutaan nanosta
 **Luodaan admin käyttäjä**
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/697b0373-b5c5-4a76-8c70-537aedc41c1d)
+
+**Käynnistetään kehityspalvelin**
+
+./manage.py runserver
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/cb1e6fdf-d8d1-43ab-ba72-91ad759f5ae8)
