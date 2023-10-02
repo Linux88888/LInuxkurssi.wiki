@@ -159,3 +159,57 @@ echo "Statically see you at TeroKarvinen.com."|tee publicwsgi/valtteri/static/in
 sudoedit /etc/apache2/sites-available/valtteri.conf
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/64de248e-74b4-40ea-bbaa-2a01a92daa07)
+
+Tallennus ctrl + s
+
+poistutaan ctrl + q
+
+**Otetaan uusi sivu käyttöön ja poistetaan vanha sivu**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/9bcc268e-bf4f-4e82-9074-d08cb2b2779d)
+
+**Asennetaan virtuaali django**
+
+sudo apt-get -y install virtualenv
+
+
+**Otetaan käyttöön virtuaali tila**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/15da7736-ef27-4d71-a9ae-1c09ba5c9064)
+
+
+**Asennetaan django ja luodaan uusi projekti**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/b6b5eee8-d016-4b60-b166-883973bb79ea)
+
+
+**Yhdistetään python apacheen**
+
+sudo apt-get -y install libapache2-mod-wsgi-py3
+
+**Poistetaan debug**
+
+cd publicwsgi/valtteri/
+
+micro valtteri/settings.py
+
+DEBUG = False
+
+ALLOWED_HOSTS = ["localhost", "your_domain_name.com"]
+
+**Käytetään staattisia tiedostoja**
+
+cd publicwsgi/valtteri/
+
+micro valtteri/settings.py
+
+Lisätään: STATIC_ROOT = os.path.join(BASE_DIR, 'static/')
+
+ja lopulta 
+
+./manage.py collectstatic
+
+
+
+
+
