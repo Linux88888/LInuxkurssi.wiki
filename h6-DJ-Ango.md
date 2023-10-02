@@ -1,4 +1,4 @@
-x)
+**x)**
 
 **Python Web/ Idea to Production / 2023 / Tero Karvinen**
 - Palvelee asiakkaita Linuxilla, Macilla, Windowsilla, iPhonella, Androidilla - millä vain selaimella.
@@ -24,7 +24,7 @@ x)
 - Palvele staattisia tiedostoja Apache-palvelimella.
 - Vianmääritys: Tarkista virhelokit ja varmista, että Django ja Apache on asennettu oikein.
 
-a)
+**a)**
 
 **Asennetaan paketit: **
 
@@ -67,5 +67,19 @@ cd myproject
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/bb9783db-bf4c-47c2-bb52-f4057b92d72a)
 
 
+**b)**
 
+**Luodaan uusi sovellus crm**
+
+- ./manage.py startapp crm
+
+Avataan nanossa tiedosto crm/models.py 
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/f8c22a50-18ef-44d1-ad46-d906e44bd5f3)
+
+Ctrl + o tallennetaan tiedosto 
+
+y kyllä
+
+ctrl + x poistutaan nanosta
 
