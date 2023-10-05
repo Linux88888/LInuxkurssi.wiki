@@ -21,3 +21,7 @@ Javalla:
 nano HeiMaailma.java kirjoitettuna terminaaliin. Kirjoitetaan koodi nanoon ja tallennetaan ctrl + o ja exit ctrl + x
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/928a6e79-db90-447a-9068-31cb0a210699)
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/d97bb7bd-09af-4802-815f-76c92ed9cbcc)
+
+Huomattavasti helpompi operaatio pythonilla. Mutta ylempänä java käännettiin ja suoritettiin javac ja java komennoilla.
