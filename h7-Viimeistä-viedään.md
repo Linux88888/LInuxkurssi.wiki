@@ -115,3 +115,7 @@ Toimii
 
 
 Käyttäjän poistaminen tosin ei onnistunut, eikä tämän kotihakemiston.
+
+Terminaalin uudelleen käynnistämisen jälkeen:
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/b4d4d82c-e535-4823-bcbf-94a6a88d4798)
