@@ -98,3 +98,15 @@ echo "Hei maailma!"
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/487dabbf-5979-4bde-ba47-270222de9d8c)
 
 chmod antaa oikeudet ajaa skriptin ja ./VV.sh suorittaa skriptin tämän jälkeen.
+
+**e) Tee uusi komento Linuxiin. Osoita, että se toimii kaikilla käyttäjillä ja ilman, että tarvitsee kirjoittaa polkua tuohon komentoon. (Voit käyttää esimerkkiohjelmana äsken tekemääsi shell scriptiä)**
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/95cbe32a-c105-48ef-a5b3-28c84e16ef8f)
+
+Käytetään järjestelmän adminia ja siirretään mv komennolla edellisessä harjoituksessa tehty harjoitus yleiseen bin kansioon, jotta myös muut käyttäjät voivat käyttää sitä. 
+
+Käytetään chmod komentoa sen aktivoimiseksi.
+
+Luodaan uusi käyttäjä Testi ja testataan toimivuus. Komennolla VV
+
+Toimii
