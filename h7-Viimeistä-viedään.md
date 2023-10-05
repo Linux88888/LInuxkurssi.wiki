@@ -1,5 +1,22 @@
 **x)** Kaikki läksyt tähän. Palauta tähän linkki kuhunkin läksyraporttisi.
 
+https://github.com/Linux88888/LInuxkurssi/wiki/Viikko-0-teht%C3%A4v%C3%A4
+
+https://github.com/Linux88888/LInuxkurssi/wiki/H1-Linux-kurssi
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h2-Komentaa-Pingviini
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h3-Hello-Web-Server
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h4-Maailma-kuule
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h5-Nimitt%C3%A4in
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h6-DJ-Ango
+
+https://github.com/Linux88888/LInuxkurssi/wiki/h7-Viimeist%C3%A4-vied%C3%A4%C3%A4n/
+
+
 **y)** Lue ja tiivistä. Tiivistelmäksi riittää muutama ranskalainen viiva per artikkeli. (Tässä alakohdassa ei tarvitse tehdä testejä tietokoneella)
 Karvinen 2018: [Hello World Python3, Bash, C, C++, Go, Lua, Ruby, Java – Programming Languages on Ubuntu 18.04](https://terokarvinen.com/2018/hello-python3-bash-c-c-go-lua-ruby-java-programming-languages-on-ubuntu-18-04/) (Voit esimerkiksi poimia tästä pari itselle relevanttia kieltä)
 
