@@ -110,3 +110,8 @@ Käytetään chmod komentoa sen aktivoimiseksi.
 Luodaan uusi käyttäjä Testi ja testataan toimivuus. Komennolla VV
 
 Toimii
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/37fddd55-9d9c-4081-8184-bc88f06d4e57)
+
+
+Käyttäjän poistaminen tosin ei onnistunut, eikä tämän kotihakemiston.
