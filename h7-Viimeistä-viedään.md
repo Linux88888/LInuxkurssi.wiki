@@ -123,3 +123,12 @@ Terminaalin uudelleen käynnistämisen jälkeen:
 
 **f) Intelligent intelligence. Ratkaise vanha arvioitava laboratorioharjoitus tältä kurssilta. Saa soveltaaa. Jos harjoituksessa on kohtia, jotka ovat liian vaikeita tai kovin erilaisia kuin tällä toteutuksella opetetut, voit vaihtaa ne sopivampaan tai jopa hypätä niiden yli.**
 
+sudo apt update sudo apt install apache2 php libapache2-mod-php
+
+Asennetaan apache2 ja php kirjasto.
+
+echo "<!DOCTYPE html><html><head><title>jorma</title></head><body><h1>Jorma Mähkylän kotisivu</h1></body></html>" | sudo tee /var/www/html/jorma.html 
+
+Luodaan jokaiselle työntekijälle oma kotisivu. Copy paste ja vaihda nimi.
+
+sudo adduser maija sudo usermod -aG sudo maija  Luodaan käyttäjä maija ja tehdään hänestä admin
