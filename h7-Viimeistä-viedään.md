@@ -144,3 +144,14 @@ sudo nano /var/www/jorma/index.html  avataan jorman kotisivu
     CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ctrl + o ja ctrl + x tallenus ja poistuminen
+
+sudo a2ensite sleep.example.com.conf
+sudo systemctl reload apache2
+
+Luodaan ja aktivoidaan tämä sivu ja bootataan apache.
+
+sudo apt install ufw
+sudo ufw enable
+sudo ufw allow 80/tcp
+
+Asennetaan palomuuri ja otetaan se käyttöön ja mahdollistetaan liikenne portista 80
