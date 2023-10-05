@@ -132,3 +132,15 @@ echo "<!DOCTYPE html><html><head><title>jorma</title></head><body><h1>Jorma Mäh
 Luodaan jokaiselle työntekijälle oma kotisivu. Copy paste ja vaihda nimi.
 
 sudo adduser maija sudo usermod -aG sudo maija  Luodaan käyttäjä maija ja tehdään hänestä admin
+
+echo "127.0.0.1 sleep.example.com" | sudo tee -a /etc/hosts  käytetään simuloimiseen localhost osoitetta
+
+sudo nano /var/www/jorma/index.html  avataan jorman kotisivu
+
+<VirtualHost *:80>
+    ServerName sleep.example.com
+    DocumentRoot /var/www/jorma
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+ctrl + o ja ctrl + x tallenus ja poistuminen
