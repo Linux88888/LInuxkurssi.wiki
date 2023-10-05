@@ -87,3 +87,12 @@ Python 3 avaa terminaalissa python terminaalin
 Poistutaan exit() komennolla
 
 **d) Tee shell script.**
+
+Avataan  nano ja lisätään koodi:
+
+ #!/bin/bash 
+
+echo "Hei maailma!"
+
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/487dabbf-5979-4bde-ba47-270222de9d8c)
