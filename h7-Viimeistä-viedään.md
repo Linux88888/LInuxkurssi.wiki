@@ -31,3 +31,15 @@ C:llä)
 kirjoitetaan terminaaliin nano hei_maailma.c Kirjoitetaan alla oleva koodi nanoon ja tallennus ctrl + o ja exit ctrl + x
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/14215d90-9bf5-4086-824b-ee5d30f75e45)
+
+Käännetään koodi 
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/54703fc8-1c1f-4c37-9852-03a3ede3bfab)
+
+Kirjoitus virhe. Kannattaisi aina kopioida koodit kirjoittamisen sijaan....
+
+Avataan nano ja poistetaan ylimääräinen i.
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/73840040-fb10-47a4-a3ed-dc4264bbe0b8)
+
+Käännetty koodi toimii ja tulostaa käskettäessä Hei maailma!
+
