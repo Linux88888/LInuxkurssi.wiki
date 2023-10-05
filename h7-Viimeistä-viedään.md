@@ -78,3 +78,8 @@ nano hei_maailma.rb ja kirjoitetaan nanoon: puts "Hei maailma!" ctrl + o tallenn
 
 Rubyllä saadaan koodi myös suoraan näkyviin terminaalissa.
 
+**c) Esittele Pythonin käyttöä interaktiivisena taskulaskimena. Voit käyttää myös Jupyteria, eli ipython3-liittymää.**
+
+Python 3 avaa terminaalissa python terminaalin
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/9a77c4b6-de13-485b-9320-79c2b6046e5d)
