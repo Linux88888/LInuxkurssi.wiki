@@ -119,3 +119,7 @@ Käyttäjän poistaminen tosin ei onnistunut, eikä tämän kotihakemiston.
 Terminaalin uudelleen käynnistämisen jälkeen:
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/b4d4d82c-e535-4823-bcbf-94a6a88d4798)
+
+
+**f) Intelligent intelligence. Ratkaise vanha arvioitava laboratorioharjoitus tältä kurssilta. Saa soveltaaa. Jos harjoituksessa on kohtia, jotka ovat liian vaikeita tai kovin erilaisia kuin tällä toteutuksella opetetut, voit vaihtaa ne sopivampaan tai jopa hypätä niiden yli.**
+
