@@ -21,6 +21,13 @@ https://github.com/Linux88888/LInuxkurssi/wiki/h7-Viimeist%C3%A4-vied%C3%A4%C3%A
 ****y)** Lue ja tiivistä. Tiivistelmäksi riittää muutama ranskalainen viiva per artikkeli. (Tässä alakohdassa ei tarvitse tehdä testejä tietokoneella)**
 **Karvinen 2018: [Hello World Python3, Bash, C, C++, Go, Lua, Ruby, Java – Programming Languages on Ubuntu 18.04](https://terokarvinen.com/2018/hello-python3-bash-c-c-go-lua-ruby-java-programming-languages-on-ubuntu-18-04/) (Voit esimerkiksi poimia tästä pari itselle relevanttia kieltä)**
 
+- Artikkelissa esitellään, miten suoritetaan tärkeimmät ohjelmointikielet Linuxissa: Python 3, Bash, C, C++, Go, Lua, Ruby ja Java.
+
+- Jokaiselle kielelle annetaan esimerkkikoodi ja suoritusohjeet
+
+- Kaikki ohjelmat alkavat " Hello World" Sillä testataan että ohjelmat varmasti toimivat
+
+
 **a) Käännä "Hei maailma" Pythonilla, Javalla ja C-kielellä. (Kirjoita lähdekoodi erilliseen tiedostoon, vaikka Pythonissa onkin interaktiivinen tulkki [REPL])**
 
 Luodaan uusi tiedosto nano hei_maailma.py
