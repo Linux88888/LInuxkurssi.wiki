@@ -83,3 +83,7 @@ Rubyllä saadaan koodi myös suoraan näkyviin terminaalissa.
 Python 3 avaa terminaalissa python terminaalin
 
 ![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/9a77c4b6-de13-485b-9320-79c2b6046e5d)
+
+Poistutaan exit() komennolla
+
+**d) Tee shell script.**
