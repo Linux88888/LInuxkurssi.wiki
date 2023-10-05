@@ -43,3 +43,13 @@ Avataan nano ja poistetaan ylimääräinen i.
 
 Käännetty koodi toimii ja tulostaa käskettäessä Hei maailma!
 
+**b) Käännä "Hei maailma" jollain muulla kielellä (kuin Python, Java, C).**
+
+sudo apt install ruby-full
+
+nano hei_maailma.rb ja kirjoitetaan nanoon: puts "Hei maailma!" ctrl + o tallennus ctrl + x exit
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/8b4e86aa-baab-41b2-91dc-c4ca7b551903)
+
+Rubyllä saadaan koodi myös suoraan näkyviin terminaalissa.
+
