@@ -165,11 +165,8 @@ Asennetaan palomuuri ja otetaan se käyttöön ja mahdollistetaan liikenne porti
 
 **g) Asenna arvioitavaa laboratorioharjoitusta varten itsellesi uusi tyhjä virtuaalikone. Suosittelen Debian 12-Bookworm, amd64. Koneella saa halutessasi olla paketit päivitettynä ja palomuuri asennettuna. Koneella ei saa olla näiden lisäksi muita asetuksia ja ohjelmia kuin ne, jotka tulivat tavalliesn asennuksen yhteydessä. Katso, että koneella on toimiva nettiyhteys, riittävästi kovalevytilaa ja RAM-muistia. Virtuaalikoneella ei saa olla luottamuksellisia tietoja.**
 
-Aluksi asennetaan Virtualbox ohjelmisto osoitteesta: https://www.virtualbox.org/wiki/Downloads Tämän jälkeen valitsin: Type: Linux Version: Debian (64-bit) Hardware: base memory 8000mb ja 4 cpu Hard disk: 20gb tilaa Klikkasin finish.
+Aluksi asennetaan Virtualbox ohjelmisto osoitteesta: https://www.virtualbox.org/wiki/Downloads Tämän jälkeen valitsin: Type: Linux Version: Debian (64-bit) Hardware: base memory 8000mb ja 3 cpu Hard disk: 60gb tilaa Klikkasin finish.
 
-Tuplaklikkasin virtuaali konetta. Kone pyysi levyn sijainti, johon valitsin image tiedoston. Seuraavaksi valitsin live version aloitus vaihtoehdoista. Ensimmäisellä avauskerralla kone ilmoitti:
+Tuplaklikkasin virtuaali konetta. Kone pyysi levyn sijainti, johon valitsin image tiedoston. Seuraavaksi valitsin live version aloitus vaihtoehdoista. 
 
-
-Tämän jälkeen Linux avautui hyvin ja verkkoselaimella pääsi myös tälle sivulle. Seuraavaksi aloitin Debianin asennuksen.
-
-Tervetuloa valitsekieli: American english Alue: Suomi Näppäimistö: Suomi Levy: Tyhjennä kaikki ja 20gb osio Käyttäjät: Käyttäjän luonti ja salasanan ja ei valita täppää automaattinen sisäänkirjautuminen Yhteenveto: tässä kohtaa seuraava painike jäi piiloon. Tuplaklikkaamalla ruutua se tuli näkyviin. Asenna: Painoin asenna Valmis
+Tervetuloa valitsekieli: American english Alue: Suomi Näppäimistö: Suomi Levy: Tyhjennä kaikki ja 60gb osio Käyttäjät: Käyttäjän luonti ja salasanan ja ei valita täppää automaattinen sisäänkirjautuminen Yhteenveto: tässä kohtaa seuraava painike jäi piiloon. Tuplaklikkaamalla ruutua se tuli näkyviin. Asenna: Painoin asenna Valmis
