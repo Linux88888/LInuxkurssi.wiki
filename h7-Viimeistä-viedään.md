@@ -170,3 +170,14 @@ Aluksi asennetaan Virtualbox ohjelmisto osoitteesta: https://www.virtualbox.org/
 Tuplaklikkasin virtuaali konetta. Kone pyysi levyn sijainti, johon valitsin image tiedoston. Seuraavaksi valitsin live version aloitus vaihtoehdoista. 
 
 Tervetuloa valitsekieli: American english Alue: Suomi Näppäimistö: Suomi Levy: Tyhjennä kaikki ja 60gb osio Käyttäjät: Käyttäjän luonti ja salasanan ja ei valita täppää automaattinen sisäänkirjautuminen Yhteenveto: tässä kohtaa seuraava painike jäi piiloon. Tuplaklikkaamalla ruutua se tuli näkyviin. Asenna: Painoin asenna Valmis
+
+![image](https://github.com/Linux88888/LInuxkurssi/assets/143414956/635fa5eb-b036-48ec-a76e-5cebc76ae2b1)
+
+
+sudo apt-get update
+
+Sudo apt-get upgrade
+
+sekä palomuurin porttien avaaminen ja sen päälle laittaminen.
+
+Tämän jälkeen testasin vielä että verkkoyhteys toimii ja pääsin sivulle finnair.lat
